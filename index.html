@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Theme Toggle Button -->
+  <header class="top-nav">
+    <div class="logo">MyPortfolio</div>
+    <button id="theme-toggle" class="toggle-btn">Toggle Mode</button>
+  </header>
+
+  <!-- Main Grid Layout -->
+  <main class="grid-container">
+    
+    <!-- Hero Section -->
+    <section class="hero-card">
+      <h1>Hello, I am a Developer</h1>
+      <p>I build beautiful and responsive websites.</p>
+    </section>
+
+    <!-- Project 1 -->
+    <div class="card">
+      <h3>Project One</h3>
+      <p>A cool web app built with modern tech stack.</p>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="card">
+      <h3>Project Two</h3>
+      <p>An e-commerce site with full checkout system.</p>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="card">
+      <h3>Project Three</h3>
+      <p>A real-time dashboard with charts and data.</p>
+    </div>
+
+  </main>
+
+  <!-- Theme Switcher Script -->
+  <script>
+    const btn = document.getElementById('theme-toggle');
+    btn.addEventListener('click', () => {
+      document.body.classList.toggle('dark-theme');
+    });
+  </script>
+</body>
+</html>
